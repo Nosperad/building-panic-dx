@@ -1,0 +1,30 @@
+// Ressources de l'exe autonome : icône du jeu d'origine (extraite de BPANIC.EXE) et informations de version
+BPANICON ICON "bpanic.ico"
+// manifeste : apparence moderne des fenêtres de Windows (fenêtre « jouer en ligne »), droits normaux
+1 24 "app.manifest"
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEOS 0x40004
+FILETYPE 1
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040C04B0"
+    BEGIN
+      VALUE "FileDescription", "Building Panic DX"
+      VALUE "ProductName", "Building Panic DX"
+      VALUE "FileVersion", "1.0"
+      VALUE "ProductVersion", "1.0"
+      VALUE "CompanyName", "Nosperad"
+      VALUE "LegalCopyright", "Jeu d'origine (c) 2001 D-YAMA. Edition DX non officielle et gratuite (2026) par NOSPERAD."
+      VALUE "Comments", "Version amelioree de Building Panic (2001) pour Windows, avec jeu en ligne. Realisee avec l'aide de Claude Opus 5.5 (Anthropic)."
+      VALUE "InternalName", "BuildingPanicDX"
+      VALUE "OriginalFilename", "BuildingPanicDX.exe"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x040C, 0x04B0
+  END
+END
