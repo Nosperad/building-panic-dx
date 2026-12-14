@@ -8,6 +8,22 @@ cover the windows of a building faster than the rival workers.
 
 *Version française plus bas.*
 
+<p align="center"><img src="docs/images/partie_1.gif" width="640" alt="Building Panic DX gameplay"></p>
+
+<p align="center">
+<img src="docs/images/carreau.gif" width="400" alt="Covering a window">
+<img src="docs/images/saut_ennemi.gif" width="400" alt="Jumping on a rival worker">
+</p>
+
+<p align="center">
+<img src="docs/images/menu.png" width="400" alt="Main menu">
+<img src="docs/images/versus.png" width="400" alt="Versus mode">
+</p>
+<p align="center">
+<img src="docs/images/choix_joueur.png" width="400" alt="Player select">
+<img src="docs/images/en_ligne.png" width="400" alt="Online play">
+</p>
+
 ---
 
 ## What is it, technically?
