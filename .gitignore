@@ -1,0 +1,4 @@
+build/
+original/*
+!original/README.txt
+*.o
