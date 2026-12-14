@@ -15,15 +15,6 @@ cover the windows of a building faster than the rival workers.
 <img src="docs/images/saut_ennemi.gif" width="400" alt="Jumping on a rival worker">
 </p>
 
-<p align="center">
-<img src="docs/images/menu.png" width="400" alt="Main menu">
-<img src="docs/images/versus.png" width="400" alt="Versus mode">
-</p>
-<p align="center">
-<img src="docs/images/choix_joueur.png" width="400" alt="Player select">
-<img src="docs/images/en_ligne.png" width="400" alt="Online play">
-</p>
-
 ---
 
 ## What is it, technically?
@@ -60,6 +51,15 @@ below.
 - **Pause menu** with *Resume* and *Quit*: go back to the title screen without closing the game.
 - Faithful to the original: same levels, enemies, rules and difficulty (see
   [DIFFERENCES.md](DIFFERENCES.md)), with many bug fixes and some balancing.
+
+<p align="center">
+<img src="docs/images/menu.png" width="400" alt="Main menu">
+<img src="docs/images/jeu.png" width="400" alt="Stage 1">
+</p>
+<p align="center">
+<img src="docs/images/choix_joueur.png" width="400" alt="Player select">
+<img src="docs/images/versus.png" width="400" alt="Versus mode">
+</p>
 
 ## Download and play
 
