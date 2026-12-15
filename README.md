@@ -8,13 +8,6 @@ cover the windows of a building faster than the rival workers.
 
 *Version française plus bas.*
 
-<p align="center"><img src="docs/images/partie_1.gif" width="640" alt="Building Panic DX gameplay"></p>
-
-<p align="center">
-<img src="docs/images/carreau.gif" width="400" alt="Covering a window">
-<img src="docs/images/saut_ennemi.gif" width="400" alt="Jumping on a rival worker">
-</p>
-
 ---
 
 ## What is it, technically?
