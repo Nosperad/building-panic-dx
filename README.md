@@ -1,3 +1,5 @@
+![Building Panic DX](docs/images/banner.jpg)
+
 # Building Panic DX
 
 **ビルパニック** (*Biru Panikku*) — boxed release: **ドカちゃんのビルパニック** (*Doka-chan no Biru Panikku*)
